@@ -1,7 +1,3 @@
-# Unit testing notes
-
----
-
 This document is a summary of the [Boost.Test user manual](https://www.boost.org/doc/libs/1_76_0/libs/test/doc/html/index.html) and is intended to serve as a guide for us to write our unit tests. This document will change as our understanding of the Boost Unit Testing Framework (UTF) improves.
 
 ## Usage
