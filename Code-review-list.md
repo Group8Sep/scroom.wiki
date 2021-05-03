@@ -55,4 +55,4 @@ industry benchmarks.
 
   [Doxygen]: https://www.doxygen.nl/manual/docblocks.html#cppblock
   [SOLID]: https://en.wikipedia.org/wiki/SOLID
-  [Class level checks]: #sec:CLC
+  [Class level checks]: #Class-level-checks
