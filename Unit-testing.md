@@ -26,7 +26,7 @@ The plugin is located in the `exampleplugin` directory, which contains a `CMakeL
 
 `CMakeLists.txt`:
 
-```cmake=
+```cmake
 # Here we define the target for the plugin itself
 add_library(exampleplugin SHARED)
 # Add source files to the target
@@ -75,7 +75,7 @@ Next we'll add a function to illustrate the test with. (We also add the function
 
 `src/exampleplugin.cc`:
 
-```cpp=
+```c++
 int add(int a, int b) { return a + b; }
 ```
 
@@ -84,7 +84,7 @@ Next we define the test module that will contain our test suites and test cases.
 
 `test/main.cc`
 
-```cpp=
+```c++
 // Define the test module BEFORE the #include!
 // The name can contain spaces
 #define BOOST_TEST_MODULE ExamplePlugin Test Module
@@ -97,7 +97,7 @@ Now we can define our test cases:
 
 `test/exampleplugin_tests.cc`:
 
-```cpp=
+```c++
 // We have to include the unit_test header here too
 #include <boost/test/unit_test.hpp>
 // Include the plugin's header
