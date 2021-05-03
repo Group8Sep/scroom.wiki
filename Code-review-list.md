@@ -30,7 +30,7 @@ industry benchmarks.
 
 1.  Module size  
     Software Lines of Code, that is, effective lines excluding blank
-    lines and comments. Threshold: *S**L**O**C* \<  = 400)
+    lines and comments. Threshold: *SLOC* \<  = 400)
 
 2.  Class complexity  
     HARD TO CHECK SO WE WILL LEAVE THIS FOR NOW (AT LEAST I DONT KNOW
