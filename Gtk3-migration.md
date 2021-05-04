@@ -1,8 +1,6 @@
 # GTK 2 -> 3
 [GNOME Migration guide](https://developer.gnome.org/gtk3/stable/gtk-migrating-2-to-3.html)
 - All preparation steps seem to work already (so we hopefully only have to look at the time of migration sections)
-    - Cairo for drawing -> There are two files still using GDK_Drawable: gui/source 448 & libs/tiled-bitmaps/tools 26.
-      Change needed to use Cairo drawing instead
 - Building with Gtk3 gives no errors during cmake preparations (simply remove libgtk2 and install libgtk3)
 
 
@@ -14,3 +12,5 @@
     - [ruler.cpp](https://gitlab.com/inkscape/inkscape/-/blob/16a2a7625f29273dfa8b67695ee55fed9667b0ba/src/widgets/ruler.cpp) (2014)
     - [ruler.h](https://gitlab.com/inkscape/inkscape/-/blob/16a2a7625f29273dfa8b67695ee55fed9667b0ba/src/widgets/ruler.h) (2013)
 * Build files with specific errors for [Scroom](files/BuildOutScroom.txt) and [GtkRuler](files/BuildOutRuler.txt)
+* There are two files still using GDK_Drawable_get_visible: gui/source 448 & libs/tiled-bitmaps/tools 26.
+  Change needed to use GDK_window instead
