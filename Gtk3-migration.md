@@ -7,6 +7,8 @@
 # Known current issues
 * GtkRuler is not supported. Best idea is probably to look at some other opensource project which used GtkRuler and ported it to gtk3 ([Inkscape](https://bugs.launchpad.net/inkscape/+bug/802125))
     - [GIMP commit](https://gitlab.gnome.org/GNOME/gimp/commit/ae67f09ddd10a2e17baf182f22ba73eded077f2a) where GTKruler was ported to gimpRuler
-    - [ink-ruler.h](https://gitlab.com/inkscape/inkscape/-/blob/master/src/ui/widget/ink-ruler.h)
-    - [ink-ruler.cpp](https://gitlab.com/inkscape/inkscape/-/blob/master/src/ui/widget/ink-ruler.cpp)
+    - [ink-ruler.h](https://gitlab.com/inkscape/inkscape/-/blob/master/src/ui/widget/ink-ruler.h) (Current)
+    - [ink-ruler.cpp](https://gitlab.com/inkscape/inkscape/-/blob/master/src/ui/widget/ink-ruler.cpp) (Current)
+    - [ruler.cpp](https://gitlab.com/inkscape/inkscape/-/blob/16a2a7625f29273dfa8b67695ee55fed9667b0ba/src/widgets/ruler.cpp) (2014)
+    - [ruler.h](https://gitlab.com/inkscape/inkscape/-/blob/16a2a7625f29273dfa8b67695ee55fed9667b0ba/src/widgets/ruler.h) (2013)
 * Build files with specific errors for [Scroom](files/BuildOutScroom.txt) and [GtkRuler](files/BuildOutRuler.txt)
