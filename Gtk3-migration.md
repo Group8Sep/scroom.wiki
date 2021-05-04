@@ -11,7 +11,7 @@
     - [ink-ruler.cpp](https://gitlab.com/inkscape/inkscape/-/blob/master/src/ui/widget/ink-ruler.cpp) (Current)
     - [ruler.cpp](https://gitlab.com/inkscape/inkscape/-/blob/16a2a7625f29273dfa8b67695ee55fed9667b0ba/src/widgets/ruler.cpp) (2014)
     - [ruler.h](https://gitlab.com/inkscape/inkscape/-/blob/16a2a7625f29273dfa8b67695ee55fed9667b0ba/src/widgets/ruler.h) (2013)
-* Build files with specific errors for [Scroom](files/BuildOutScroom.txt) and [GtkRuler](files/BuildOutRuler.txt)
+* Build files with specific errors for [Scroom](files/BuildOutScroom.txt) ~~and [GtkRuler](files/BuildOutRuler.txt)~~
 * (4-5-21) GTKRuler3 now has no build errors, but has not been tested yet
 
 
