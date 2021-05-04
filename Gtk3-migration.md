@@ -12,5 +12,39 @@
     - [ruler.cpp](https://gitlab.com/inkscape/inkscape/-/blob/16a2a7625f29273dfa8b67695ee55fed9667b0ba/src/widgets/ruler.cpp) (2014)
     - [ruler.h](https://gitlab.com/inkscape/inkscape/-/blob/16a2a7625f29273dfa8b67695ee55fed9667b0ba/src/widgets/ruler.h) (2013)
 * Build files with specific errors for [Scroom](files/BuildOutScroom.txt) and [GtkRuler](files/BuildOutRuler.txt)
-* There are two files still using GDK_Drawable_get_visible: gui/source 448 & libs/tiled-bitmaps/tools 26.
-  Change needed to use GDK_window instead
+
+
+# Changes during migration (Only done for Scroom and not Canon plugin)
+* Replace size_request by get_preferred_width/height
+    - Found nothing
+* Replace GdkRegion by cairo_region_t
+    - GdkRectangle
+    - gdk_region_get_clipbox()
+    - gdk_region_destroy()	
+* Replace GdkPixmap by cairo surfaces
+    - Found nothing
+* Replace GdkColormap by GdkVisual
+    - Found nothing
+* GdkDrawable is gone
+    - There are two files still using GDK_Drawable_get_visible: gui/source 448 & libs/tiled-bitmaps/tools 26.
+      Change needed to use GDK_window instead
+* Event filtering
+    - Found nothing
+* Backend-specific code
+    - Found nothing
+* GtkPlug and GtkSocket
+    - Found nothing
+* The GtkWidget::draw signal
+    - Already uses Cairo but not sure if its compatible with GTK 3
+* GtkProgressBar orientation
+    - Found nothing
+* Check your expand and fill flags
+    - ???
+* Scrolling changes
+    - Found nothing
+* GtkObject is gone
+    - Found nothing
+* GtkEntryCompletion signal parameters
+    - Found nothing
+* Resize grips
+    - Found nothing
