@@ -34,7 +34,7 @@ industry benchmarks.
 
 2.  Class complexity  
     HARD TO CHECK SO WE WILL LEAVE THIS FOR NOW (AT LEAST I DONT KNOW
-    HOW TO CHECK THIS FOR C++
+    HOW TO CHECK THIS FOR C++)
 
     We use cyclomatic complexity metrics. Average complexity per class.
     Threshold: Cyclomatic complexity  \< 10) Maximum method complexity
